@@ -1,0 +1,39 @@
+{
+  "name": "my-space",
+  "version": "8.4.1",
+  "description": "A desktop file explorer that turns files and folders into an interactive universe of planets and galaxies.",
+  "author": "Matin Sobhani",
+  "license": "MIT",
+  "homepage": "https://github.com/matinsobhanidev/My-Space#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matinsobhanidev/My-Space.git"
+  },
+  "bugs": {
+    "url": "https://github.com/matinsobhanidev/My-Space/issues"
+  },
+  "keywords": [
+    "my-space",
+    "electron",
+    "desktop",
+    "file-explorer",
+    "file-manager",
+    "galaxy",
+    "planets",
+    "visual-file-manager"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "main": "main.js",
+  "scripts": {
+    "start": "node server.js",
+    "desktop": "electron .",
+    "pack": "electron-packager . \"My Space\" --platform=win32 --arch=x64 --out=dist --overwrite --asar=false --icon=build/icon.ico --ignore=\"^/dist\" --ignore=\"^/pins\\\\.json$\" --ignore=\"\\\\.zip$\" --ignore=\"^/CHANGELOG\""
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.3.0",
+    "electron": "45.5.0"
+  },
+  "productName": "My Space"
+}

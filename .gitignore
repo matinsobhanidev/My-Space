@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build and packaging output
+dist/
+out/
+release/
+
+# User-specific application data
+pins.json
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Logs and runtime files
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary files and archives
+*.tmp
+*.temp
+*.bak
+*.zip
+
+# Packaged executables are published through GitHub Releases
+*.exe
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*~
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test coverage
+coverage/
